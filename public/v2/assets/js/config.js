@@ -154,7 +154,7 @@ window.FVEM50 = {
         { mesa: true, ey: { es: 'Mesa redonda 1', eu: '1. mahai-ingurua' },
           t: { es: 'La nueva generación industrial', eu: 'Industria-belaunaldi berria' },
           d: { es: 'Cómo se emprende hoy en la industria y qué retos trae crecer y consolidarse.', eu: 'Nola ekiten zaion gaur egun industriari eta zer erronka dakartzan hazteak eta finkatzeak.' },
-          ponentes: [ { n: 'Javier Díaz', e: 'Madit Metal', num: '04999' }, { n: 'Javier Alonso', e: 'Litek Pharma', num: '05162' }, { n: 'Jorge Dafonte', e: 'Aresar' } ],
+          ponentes: [ { n: 'Javier Díaz', e: 'Madit Metal', num: '04999' }, { n: 'Javier Alonso', e: 'Litek Industrial', num: '05162' }, { n: 'Jorge Dafonte', e: 'Aresar' } ],
           modera: { n: 'Aloña Velasco', c: { es: 'periodista', eu: 'kazetaria' } } },
         { mesa: true, ey: { es: 'Mesa redonda 2', eu: '2. mahai-ingurua' },
           t: { es: 'La industria consolidada', eu: 'Industria finkatua' },
