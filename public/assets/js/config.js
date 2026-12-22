@@ -154,8 +154,7 @@ window.FVEM50 = {
           d: { es: 'Javier Díaz (Madit Metal), Javier Alonso (Litek Pharma) y Jorge Dafonte (Aresar): cómo se emprende hoy en la industria y qué retos trae crecer y consolidarse.', eu: 'Javier Díaz (Madit Metal), Javier Alonso (Litek Pharma) eta Jorge Dafonte (Aresar): nola ekiten zaion gaur egun industriari eta zer erronka dakartzan hazteak eta finkatzeak.' } },
         { t: { es: 'Mesa redonda 2: empresas consolidadas', eu: '2. mahai-ingurua: enpresa finkatuak' },
           d: { es: 'Antón Pradera (CIE Automotive), José Antonio Jainaga (Sidenor) y Javier Ormazabal (Grupo Velatia): grandes decisiones empresariales, capacidad de adaptación y futuro del sector.', eu: 'Antón Pradera (CIE Automotive), José Antonio Jainaga (Sidenor) eta Javier Ormazabal (Velatia Taldea): enpresa-erabaki handiak, egokitzeko gaitasuna eta sektorearen etorkizuna.' } },
-        { t: { es: 'Clausura institucional', eu: 'Itxiera instituzionala' } },
-        { t: { es: 'Cóctel networking (por confirmar)', eu: 'Networking koktela (zehazteke)' } }
+        { t: { es: 'Clausura institucional', eu: 'Itxiera instituzionala' } }
       ],
       info: [
         { t: { es: 'Formato', eu: 'Formatua' },
@@ -164,8 +163,8 @@ window.FVEM50 = {
           d: { es: 'Del 23 al 25 de febrero de 2027, el BEC! acoge +INDUSTRY, el gran encuentro de la fabricación avanzada, que reúne siete ferias especializadas. La jornada se celebra el último día de la feria.', eu: '2027ko otsailaren 23tik 25era, BEC!-ek +INDUSTRY hartuko du, fabrikazio aurreratuaren topaketa handia, zazpi azoka espezializatu biltzen dituena. Jardunaldia azokaren azken egunean egingo da.' } },
         { t: { es: 'Cómo llegar', eu: 'Nola iritsi' },
           d: { es: 'BEC! – Bilbao Exhibition Centre. Ronda de Azkue, 1 · 48902 Barakaldo. En metro: línea 2, estación Ansio, junto a la entrada del recinto. El BEC! dispone de aparcamiento.', eu: 'BEC! – Bilbao Exhibition Centre. Azkue errepidea, 1 · 48902 Barakaldo. Metroz: 2. linea, Ansio geltokia, esparruaren sarreraren ondoan. BEC!-ek aparkalekua du.' } },
-        { t: { es: 'Inscripción', eu: 'Izen-ematea' },
-          d: { es: 'La inscripción se realiza a través del formulario del BEC! (botón «Inscribirme» de esta página).', eu: 'Izena BEC!-en formularioaren bidez eman behar da (orrialde honetako «Eman izena» botoia).' } }
+        { t: { es: 'Inscripción gratuita · plazas limitadas', eu: 'Izen-emate doakoa · plaza mugatuak' },
+          d: { es: 'Jornada gratuita, con plazas limitadas. Es necesario inscribirse a través del formulario del BEC! (botón «Inscribirme» de esta página).', eu: 'Jardunaldia doakoa da, eta plazak mugatuak dira. Izena BEC!-en formularioaren bidez eman behar da (orrialde honetako «Eman izena» botoia).' } }
       ],
       inscripcion: 'abierta', url: 'https://formularios.bec.eu/ords/r/xxapex/formularios/formulario?p200_pf=826&p200_pc=1663&p200_pi=E#top' },
     { slug: 'mujeres-e-industria-2027', tipo: 'jornada', ini: '2027-03-09T09:30:00+01:00',
