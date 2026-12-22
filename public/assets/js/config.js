@@ -158,7 +158,7 @@ window.FVEM50 = {
         { mesa: true, ey: { es: 'Mesa redonda 2', eu: '2. mahai-ingurua' },
           t: { es: 'La industria consolidada', eu: 'Industria finkatua' },
           d: { es: 'Las grandes decisiones empresariales, la capacidad de adaptación de las empresas y el futuro del sector.', eu: 'Enpresa-erabaki handiak, enpresen egokitzeko gaitasuna eta sektorearen etorkizuna.' },
-          ponentes: [ { n: 'Antón Pradera', e: 'CIE Automotive' }, { n: 'José Antonio Jainaga', e: 'Sidenor', num: '03878' }, { n: 'Javier Ormazabal', e: 'Grupo Velatia' } ],
+          ponentes: [ { n: 'Antón Pradera', e: 'CIE Automotive', num: '00377' }, { n: 'José Antonio Jainaga', e: 'Sidenor', num: '03878' }, { n: 'Javier Ormazabal', e: 'Grupo Velatia', num: '01144' } ],
           modera: { n: 'Aloña Velasco', c: { es: 'periodista', eu: 'kazetaria' } } },
         { t: { es: 'Clausura institucional', eu: 'Itxiera instituzionala' },
           ponentes: [ { n: 'Mikel Jauregi', c: { es: 'Consejero de Industria, Transición Energética y Sostenibilidad del Gobierno Vasco', eu: 'Eusko Jaurlaritzako Industria, Trantsizio Energetiko eta Jasangarritasun sailburua' } } ] }
