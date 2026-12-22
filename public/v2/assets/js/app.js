@@ -37,7 +37,7 @@ const T = {
   ag_p:'Todos los actos del 50 aniversario en un solo lugar.',all:'Todos',v_list:'Lista',v_cal:'Calendario',
   s_open:'Inscripción abierta',s_inv:'Con invitación',s_members:'Solo empresas asociadas',s_students:'Centros y empresas participantes',ev_tbc:'Hora por confirmar',s_soon:'Próximamente',s_full:'Completo',s_past:'Celebrado',s_live:'En directo',s_free:'Entrada libre',
   ev_when:'Fecha',ev_time:'Hora',ev_where:'Lugar',ev_type:'Tipo',ev_reg:'Inscribirme',ev_reg_soon:'Inscripción próximamente',ev_route:'Cómo llegar',ev_share:'Compartir',ev_left:'Faltan',
-  ev_prog:'Programa del acto',ev_info:'Información práctica',ev_prog_all:'Ver el programa completo',ev_more:'Más citas del aniversario',ev_after:'Galería y vídeo disponibles después del acto.',
+  ev_prog:'Programa del acto',ev_info:'Información práctica',ev_mod:'Modera',ev_prog_all:'Ver el programa completo',ev_more:'Más citas del aniversario',ev_after:'Galería y vídeo disponibles después del acto.',
   pr_p:'Hora a hora, el acto central del 50 aniversario. Durante el evento, la sesión en curso se marca sola.',pr_pdf:'Descargar PDF',pr_speakers:'Intervienen',now:'Ahora',
   em_h:'Empresas asociadas',em_p:'Busca por nombre, municipio o nº de asociada y filtra por zona, municipio, tamaño o década de alta.',
   all_z:'Todas las zonas',all_m:'Todos los municipios',all_t:'Cualquier tamaño',all_d:'Cualquier década',t1:'Micro · 1–9',t2:'Pequeña · 10–49',t3:'Mediana · 50–249',t4:'Grande · 250+',dec:'Altas en los ',
@@ -87,7 +87,7 @@ const T = {
   ag_p:'50. urteurreneko ekitaldi guztiak leku bakarrean.',all:'Guztiak',v_list:'Zerrenda',v_cal:'Egutegia',
   s_open:'Izen-ematea zabalik',s_inv:'Gonbidapenarekin',s_members:'Enpresa bazkideentzat soilik',s_students:'Parte hartzen duten ikastetxe eta enpresak',ev_tbc:'Ordua zehazteke',s_soon:'Laster',s_full:'Beteta',s_past:'Eginda',s_live:'Zuzenean',s_free:'Sarrera librea',
   ev_when:'Data',ev_time:'Ordua',ev_where:'Lekua',ev_type:'Mota',ev_reg:'Eman izena',ev_reg_soon:'Izen-ematea laster',ev_route:'Nola iritsi',ev_share:'Partekatu',ev_left:'Falta da',
-  ev_prog:'Ekitaldiaren egitaraua',ev_info:'Informazio praktikoa',ev_prog_all:'Ikusi egitarau osoa',ev_more:'Urteurreneko beste hitzordu batzuk',ev_after:'Galeria eta bideoa ekitaldiaren ondoren.',
+  ev_prog:'Ekitaldiaren egitaraua',ev_info:'Informazio praktikoa',ev_mod:'Moderatzailea',ev_prog_all:'Ikusi egitarau osoa',ev_more:'Urteurreneko beste hitzordu batzuk',ev_after:'Galeria eta bideoa ekitaldiaren ondoren.',
   pr_p:'Orduz ordu, 50. urteurreneko ekitaldi nagusia. Ekitaldian zehar, unean uneko saioa automatikoki nabarmenduko da.',pr_pdf:'Deskargatu PDFa',pr_speakers:'Hizlariak',now:'Orain',
   em_h:'Enpresa bazkideak',em_p:'Bilatu izenaren, udalerriaren edo bazkide-zenbakiaren arabera, eta iragazi eremua, udalerria, tamaina edo alta-hamarkada erabiliz.',
   all_z:'Eremu guztiak',all_m:'Udalerri guztiak',all_t:'Edozein tamaina',all_d:'Edozein hamarkada',t1:'Mikroa · 1–9',t2:'Txikia · 10–49',t3:'Ertaina · 50–249',t4:'Handia · 250+',dec:'Altak: ',
@@ -574,7 +574,16 @@ function renderEvento(slug){
     <div class="body">
       ${String(tx(e.desc)).split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('')}
       ${st==='past'?`<div class="note" style="margin-top:20px">${t('ev_after')}</div>`:''}
-      ${e.agenda && e.agenda.length ? `<h2 style="font-size:30px;margin:44px 0 10px">${t('ev_prog')}</h2>${e.agenda.map((s,i)=>`<div class="ses" style="grid-template-columns:110px 1fr;padding:16px 0"><div class="hr" style="font-size:22px">${s.ini || (e.agenda.some(x => x.ini) ? '' : String(i+1).padStart(2,'0'))}</div><div><h3 style="font-size:19px">${esc(tx(s.t))}</h3>${s.d ? `<div class="pl" style="margin-top:4px">${esc(tx(s.d))}</div>` : ''}</div></div>`).join('')}` : ''}
+      ${e.agenda && e.agenda.length ? `<h2 style="font-size:30px;margin:44px 0 10px">${t('ev_prog')}</h2><div class="prg">${e.agenda.map((s,i)=>{
+        const hasIni = e.agenda.some(x => x.ini);
+        const av = n => n.split(/\s+/).filter(w => /^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0,2).map(w => w[0]).join('');
+        const emp = p => p.num && ALL.some(x => x.num_asociada === p.num) ? `<a href="#/empresas/${p.num}">${esc(p.e)}</a>` : esc(p.e || '');
+        const pp = (s.ponentes||[]).map(p => `<div class="pp"><span class="av" aria-hidden="true">${av(p.n)}</span><div><b>${esc(p.n)}</b><span>${p.c ? esc(tx(p.c)) : emp(p)}</span></div></div>`).join('');
+        const mod = s.modera ? `<div class="mod">${t('ev_mod')}: <b>${esc(s.modera.n)}</b>${s.modera.c ? `, ${esc(tx(s.modera.c))}` : ''}</div>` : '';
+        return s.mesa
+          ? `<div class="prg-mesa"><div class="ey">${esc(tx(s.ey))}</div><h3>${esc(tx(s.t))}</h3>${s.d ? `<p>${esc(tx(s.d))}</p>` : ''}${pp ? `<div class="pps">${pp}</div>` : ''}${mod}</div>`
+          : `<div class="prg-it${hasIni ? ' h' : ''}">${hasIni ? `<div class="hr">${s.ini || ''}</div>` : ''}<div><h3>${esc(tx(s.t))}</h3>${s.d ? `<div class="pl">${esc(tx(s.d))}</div>` : ''}${pp ? `<div class="pps">${pp}</div>` : ''}</div></div>`;
+      }).join('')}</div>` : ''}
       ${e.info && e.info.length ? `<h2 style="font-size:30px;margin:44px 0 10px">${t('ev_info')}</h2>${e.info.map(x=>`<div class="ses" style="grid-template-columns:1fr;padding:16px 0"><div><h3 style="font-size:19px">${esc(tx(x.t))}</h3>${x.d ? `<div class="pl" style="margin-top:4px">${esc(tx(x.d))}</div>` : ''}</div></div>`).join('')}` : ''}
       ${ses?`<h2 style="font-size:30px;margin:44px 0 10px">${t('ev_prog')}</h2>${ses.map(s=>`<div class="ses" style="grid-template-columns:110px 1fr;padding:16px 0"><div class="hr" style="font-size:22px">${s.ini}</div><div><h3 style="font-size:19px">${esc(tx(s.t))}</h3><div class="pl">${esc(tx(s.sala))}</div></div></div>`).join('')}
         <a class="more-link" style="margin-top:20px" href="#/programa">${t('ev_prog_all')} ${I('arrow')}</a>`:''}
