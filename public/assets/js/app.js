@@ -567,7 +567,7 @@ function renderEvento(slug){
         const pp = (s.ponentes||[]).map(p => `<div class="pp"><span class="av" aria-hidden="true">${av(p.n)}</span><div><b>${esc(p.n)}</b><span>${p.c ? esc(tx(p.c)) : emp(p)}</span></div></div>`).join('');
         const mod = s.modera ? `<div class="mod">${t('ev_mod')}: <b>${esc(s.modera.n)}</b>${s.modera.c ? `, ${esc(tx(s.modera.c))}` : ''}</div>` : '';
         return s.mesa
-          ? `<div class="prg-mesa"><div class="ey">${esc(tx(s.ey))}</div><h3>${esc(tx(s.t))}</h3>${s.d ? `<p>${esc(tx(s.d))}</p>` : ''}${pp ? `<div class="pps">${pp}</div>` : ''}${mod}</div>`
+          ? `<div class="prg-mesa${s.destacada ? ' top' : e.agenda.some(x => x.destacada) ? ' lite' : ''}"><div class="ey">${esc(tx(s.ey))}</div><h3>${esc(tx(s.t))}</h3>${s.d ? `<p>${esc(tx(s.d))}</p>` : ''}${pp ? `<div class="pps">${pp}</div>` : ''}${mod}</div>`
           : `<div class="prg-it${hasIni ? ' h' : ''}">${hasIni ? `<div class="hr">${s.ini || ''}</div>` : ''}<div><h3>${esc(tx(s.t))}</h3>${s.d ? `<div class="pl">${esc(tx(s.d))}</div>` : ''}${pp ? `<div class="pps">${pp}</div>` : ''}</div></div>`;
       }).join('')}</div>` : ''}
       ${e.info && e.info.length ? `<h2 style="font-size:30px;margin:44px 0 10px">${t('ev_info')}</h2>${e.info.map(x=>`<div class="ses" style="grid-template-columns:1fr;padding:16px 0"><div><h3 style="font-size:19px">${esc(tx(x.t))}</h3>${x.d ? `<div class="pl" style="margin-top:4px">${esc(tx(x.d))}</div>` : ''}</div></div>`).join('')}` : ''}

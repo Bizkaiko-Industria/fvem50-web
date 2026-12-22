@@ -156,7 +156,7 @@ window.FVEM50 = {
           d: { es: 'Cómo se emprende hoy en la industria y qué retos trae crecer y consolidarse.', eu: 'Nola ekiten zaion gaur egun industriari eta zer erronka dakartzan hazteak eta finkatzeak.' },
           ponentes: [ { n: 'Javier Díaz', e: 'Madit Metal', num: '04999' }, { n: 'Javier Alonso', e: 'Litek Industrial', num: '05162' }, { n: 'Jorge Dafonte', e: 'Aresar' } ],
           modera: { n: 'Aloña Velasco', c: { es: 'periodista', eu: 'kazetaria' } } },
-        { mesa: true, ey: { es: 'Mesa redonda 2', eu: '2. mahai-ingurua' },
+        { mesa: true, destacada: true, ey: { es: 'Mesa redonda 2', eu: '2. mahai-ingurua' },
           t: { es: 'La industria consolidada', eu: 'Industria finkatua' },
           d: { es: 'Las grandes decisiones empresariales, la capacidad de adaptación de las empresas y el futuro del sector.', eu: 'Enpresa-erabaki handiak, enpresen egokitzeko gaitasuna eta sektorearen etorkizuna.' },
           ponentes: [ { n: 'Antón Pradera', e: 'CIE Automotive', num: '00377' }, { n: 'José Antonio Jainaga', e: 'Sidenor', num: '03878' }, { n: 'Javier Ormazabal', e: 'Grupo Velatia', num: '01144' } ],
