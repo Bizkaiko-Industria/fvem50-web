@@ -24,8 +24,8 @@ window.FVEM50 = {
 
   // Cifras oficiales para la portada. Si se dejan vacías, se calculan del listado de empresas.
   cifras: {
-    empresas: 842,
-    plantilla: 34684,
+    empresas: 843,
+    plantilla: 34718,
     nota: { es: 'Datos a octubre de 2026.', eu: '2026ko urriko datuak.' },
     // Contexto (franja discreta bajo las cifras). Fuente del sector: Convenio Colectivo Provincial de la Industria Siderometalúrgica de Bizkaia (dato publicado por FVEM)
     sector: { empresas: 2000, plantilla: 60000 },
@@ -154,12 +154,12 @@ window.FVEM50 = {
         { mesa: true, ey: { es: 'Mesa redonda 1', eu: '1. mahai-ingurua' },
           t: { es: 'La nueva generación industrial', eu: 'Industria-belaunaldi berria' },
           d: { es: 'Cómo se emprende hoy en la industria y qué retos trae crecer y consolidarse.', eu: 'Nola ekiten zaion gaur egun industriari eta zer erronka dakartzan hazteak eta finkatzeak.' },
-          ponentes: [ { n: 'Javier Díaz', e: 'Madit Metal', num: '04999' }, { n: 'Javier Alonso', e: 'Litek Pharma' }, { n: 'Jorge Dafonte', e: 'Aresar' } ],
+          ponentes: [ { n: 'Javier Díaz', e: 'Madit Metal', num: '04999' }, { n: 'Javier Alonso', e: 'Litek Pharma', num: '05162' }, { n: 'Jorge Dafonte', e: 'Aresar' } ],
           modera: { n: 'Aloña Velasco', c: { es: 'periodista', eu: 'kazetaria' } } },
         { mesa: true, ey: { es: 'Mesa redonda 2', eu: '2. mahai-ingurua' },
           t: { es: 'La industria consolidada', eu: 'Industria finkatua' },
           d: { es: 'Las grandes decisiones empresariales, la capacidad de adaptación de las empresas y el futuro del sector.', eu: 'Enpresa-erabaki handiak, enpresen egokitzeko gaitasuna eta sektorearen etorkizuna.' },
-          ponentes: [ { n: 'Antón Pradera', e: 'CIE Automotive' }, { n: 'José Antonio Jainaga', e: 'Sidenor', num: '03878' }, { n: 'Javier Ormazabal', e: 'Grupo Velatia' } ],
+          ponentes: [ { n: 'Antón Pradera', e: 'CIE Automotive', num: '00377' }, { n: 'José Antonio Jainaga', e: 'Sidenor', num: '03878' }, { n: 'Javier Ormazabal', e: 'Grupo Velatia', num: '01144' } ],
           modera: { n: 'Aloña Velasco', c: { es: 'periodista', eu: 'kazetaria' } } },
         { t: { es: 'Clausura institucional', eu: 'Itxiera instituzionala' },
           ponentes: [ { n: 'Mikel Jauregi', c: { es: 'Consejero de Industria, Transición Energética y Sostenibilidad del Gobierno Vasco', eu: 'Eusko Jaurlaritzako Industria, Trantsizio Energetiko eta Jasangarritasun sailburua' } } ] }
