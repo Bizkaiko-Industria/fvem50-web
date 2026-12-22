@@ -24,8 +24,8 @@ window.FVEM50 = {
 
   // Cifras oficiales para la portada. Si se dejan vacías, se calculan del listado de empresas.
   cifras: {
-    empresas: 842,
-    plantilla: 34684,
+    empresas: 843,
+    plantilla: 34718,
     nota: { es: 'Datos a octubre de 2026.', eu: '2026ko urriko datuak.' },
     // Contexto (franja discreta bajo las cifras). Fuente del sector: Convenio Colectivo Provincial de la Industria Siderometalúrgica de Bizkaia (dato publicado por FVEM)
     sector: { empresas: 2000, plantilla: 60000 },
