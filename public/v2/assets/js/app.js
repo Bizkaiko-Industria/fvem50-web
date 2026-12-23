@@ -578,7 +578,7 @@ function renderEvento(slug){
         const hasIni = e.agenda.some(x => x.ini);
         const av = n => n.split(/\s+/).filter(w => /^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0,2).map(w => w[0]).join('');
         const emp = p => p.num && ALL.some(x => x.num_asociada === p.num) ? `<a href="#/empresas/${p.num}">${esc(p.e)}</a>` : esc(p.e || '');
-        const pp = (s.ponentes||[]).map(p => `<div class="pp"><span class="av" aria-hidden="true">${av(p.n)}</span><div><b>${esc(p.n)}</b><span>${p.c ? esc(tx(p.c)) : emp(p)}</span></div></div>`).join('');
+        const pp = (s.ponentes||[]).map(p => `<div class="pp"><span class="av${p.foto ? ' ft' : ''}" aria-hidden="true">${p.foto ? `<img src="${esc(p.foto)}" alt="" loading="lazy">` : av(p.n)}</span><div><b>${esc(p.n)}</b><span>${p.c ? esc(tx(p.c)) : emp(p)}</span></div></div>`).join('');
         const mod = s.modera ? `<div class="mod">${t('ev_mod')}: <b>${esc(s.modera.n)}</b>${s.modera.c ? `, ${esc(tx(s.modera.c))}` : ''}</div>` : '';
         return s.mesa
           ? `<div class="prg-mesa${s.destacada ? ' top' : e.agenda.some(x => x.destacada) ? ' lite' : ''}"><div class="ey">${esc(tx(s.ey))}</div><h3>${esc(tx(s.t))}</h3>${s.d ? `<p>${esc(tx(s.d))}</p>` : ''}${pp ? `<div class="pps">${pp}</div>` : ''}${mod}</div>`

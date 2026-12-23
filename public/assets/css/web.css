@@ -750,3 +750,8 @@ body.home-mode .hd{border-bottom:0;background-repeat:no-repeat}
 .prg-mesa.top .pp .av{width:64px;height:64px;font-size:19px}
 .prg-mesa.top .pp b{font-size:18px}
 .prg-mesa.top .pp div>span{font-size:14.5px}
+
+/* Fotos de ponentes */
+.pp .av.ft{overflow:hidden;padding:0;background:#ddd}
+.pp .av.ft img{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%}
+.prg-it .pp .av{width:58px;height:58px}
