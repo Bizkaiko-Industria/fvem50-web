@@ -149,7 +149,7 @@ window.FVEM50 = {
               eu: 'Zer behar da ideia bat industria bihurtzeko? Eta enpresa handi batek hamarkadaz hamarkada bere burua berrasmatzen jarraitzeko? FVEMen 50. urteurreneko hitzordu handietako batek, +INDUSTRYren barruan, bi enpresa-belaunaldi bilduko ditu Bizkaiko industriaren orainaz eta etorkizunaz zuzenean hitz egiteko.\n\nLehen mahaian, osagai teknologiko eta berritzaile handia duten sortu berri diren hiru industria-enpresak kontatuko dute nola ekiten zaion gaur egun industriari eta zer erronka dakartzan hazteak eta finkatzeak. Bigarrenean, lurraldeko hiru konpainia handi eta finkaturen arduradun nagusiek enpresa-erabaki handiei, egokitzeko gaitasunari eta sektorearen etorkizunari buruzko ikuspegia partekatuko dute. Elkarrizketa ireki eta dinamikoa, Aloña Velasco kazetariak gidatua.' },
       agenda: [
         { t: { es: 'Apertura institucional', eu: 'Irekiera instituzionala' },
-          ponentes: [ { n: 'Begoña San Miguel', c: { es: 'Presidenta de FVEM', eu: 'FVEMeko presidentea' } } ] },
+          ponentes: [ { n: 'Begoña San Miguel', foto: 'assets/img/ponentes/begona-san-miguel.webp', c: { es: 'Presidenta de FVEM', eu: 'FVEMeko presidentea' } } ] },
         { mesa: true, ey: { es: 'Mesa redonda 1', eu: '1. mahai-ingurua' },
           t: { es: 'La nueva generación industrial', eu: 'Industria-belaunaldi berria' },
           d: { es: 'Cómo se emprende hoy en la industria y qué retos trae crecer y consolidarse.', eu: 'Nola ekiten zaion gaur egun industriari eta zer erronka dakartzan hazteak eta finkatzeak.' },
@@ -158,7 +158,7 @@ window.FVEM50 = {
         { mesa: true, destacada: true, ey: { es: 'Mesa redonda 2', eu: '2. mahai-ingurua' },
           t: { es: 'La industria consolidada', eu: 'Industria finkatua' },
           d: { es: 'Las grandes decisiones empresariales, la capacidad de adaptación de las empresas y el futuro del sector.', eu: 'Enpresa-erabaki handiak, enpresen egokitzeko gaitasuna eta sektorearen etorkizuna.' },
-          ponentes: [ { n: 'Antón Pradera', e: 'CIE Automotive', num: '00377' }, { n: 'José Antonio Jainaga', e: 'Sidenor', num: '03878' }, { n: 'Javier Ormazabal', e: 'Grupo Velatia', num: '01144' } ],
+          ponentes: [ { n: 'Antón Pradera', foto: 'assets/img/ponentes/anton-pradera.webp', e: 'CIE Automotive', num: '00377' }, { n: 'José Antonio Jainaga', e: 'Sidenor', num: '03878' }, { n: 'Javier Ormazabal', e: 'Grupo Velatia', num: '01144' } ],
           modera: { n: 'Aloña Velasco', c: { es: 'periodista', eu: 'kazetaria' } } },
         { t: { es: 'Clausura institucional', eu: 'Itxiera instituzionala' },
           ponentes: [ { n: 'Mikel Jauregi', c: { es: 'Consejero de Industria, Transición Energética y Sostenibilidad del Gobierno Vasco', eu: 'Eusko Jaurlaritzako Industria, Trantsizio Energetiko eta Jasangarritasun sailburua' } } ] }
